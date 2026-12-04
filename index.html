@@ -45,23 +45,15 @@ a.game:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
     <h1>Evgeniy’s English Games</h1>
     <p>Choose a game and play. GL HF!</p>
   </header>
-  <main class="grid" id="games"></main>
+  <main class="grid" id="games">
+    <a class="game" href="tense-casino.html"><span class="emoji">🎰</span><h2>Tony’s Tense Casino</h2><p>Spin the reels and make sentences in 4 tenses.</p><span class="tag">Tenses</span></a>
+    <a class="game" href="heist-pixel-detective.html"><span class="emoji">🕵️</span><h2>Heist Pixel Detective</h2><p>Solve the case of the Pink Diamond.</p><span class="tag">The Heist</span></a>
+    <a class="game" href="irregular-verbs-game.html"><span class="emoji">⚡</span><h2>Irregular Verbs</h2><p>Practise go – went, take – took and more.</p><span class="tag">Past simple</span></a>
+    <a class="game" href="george_catch_the_flight.html"><span class="emoji">✈️</span><h2>George: Catch the Flight</h2><p>Practise English with George’s airport adventure.</p><span class="tag">Airport English</span></a>
+    <a class="game" href="AI_Assistant_Simulator.html"><span class="emoji">🤖</span><h2>AI Assistant Simulator</h2><p>Take on an AI-themed English challenge.</p><span class="tag">English practice</span></a>
+    <a class="game" href="Survive_Monday_Evgeniy.html"><span class="emoji">📅</span><h2>Survive Monday</h2><p>Can you make it through Monday in English?</p><span class="tag">English practice</span></a>
+    <div class="game soon"><span class="emoji">🎮</span><h2>Coming soon</h2><p>A new game is on the way.</p><span class="tag">Soon</span></div>
+  </main>
 </div>
-<script>
-/* To add a game: upload the HTML file, then add one line below.
-   file: the exact file name. Leave file empty ("") for "coming soon". */
-const GAMES = [
-  {emoji:"🎰", title:"Tony’s Tense Casino", text:"Spin the reels and make sentences in 4 tenses.", tag:"Tenses", file:"tense-casino.html"},
-  {emoji:"🕵️", title:"Heist Pixel Detective", text:"Solve the case of the Pink Diamond.", tag:"The Heist", file:"heist-pixel-detective.html"},
-  {emoji:"⚡", title:"Irregular Verbs", text:"Practise go – went, take – took and more.", tag:"Past simple", file:"irregular-verbs-game.html"},
-  {emoji:"🤖", title:"AI Assistant Simulator", text:"Take on an AI-themed English challenge.", tag:"English practice", file:"AI_Assistant_Simulator.html"},
-  {emoji:"📅", title:"Survive Monday", text:"Can you make it through Monday in English?", tag:"English practice", file:"Survive_Monday_Evgeniy.html"},
-  {emoji:"🎮", title:"Coming soon", text:"A new game is on the way.", tag:"Soon", file:""}
-];
-document.getElementById("games").innerHTML = GAMES.map(g => g.file
-  ? `<a class="game" href="${g.file}"><span class="emoji">${g.emoji}</span><h2>${g.title}</h2><p>${g.text}</p><span class="tag">${g.tag}</span></a>`
-  : `<div class="game soon"><span class="emoji">${g.emoji}</span><h2>${g.title}</h2><p>${g.text}</p><span class="tag">${g.tag}</span></div>`
-).join("");
-</script>
 </body>
 </html>
